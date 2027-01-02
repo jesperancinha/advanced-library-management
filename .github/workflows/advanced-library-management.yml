@@ -2,7 +2,10 @@ name: advanced-library-management
 
 on:
   push:
-    branches: [ main ]
+    branches: [ '**' ]
+  pull_request:
+    branches: [ '**' ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -19,6 +22,7 @@ jobs:
       run:  mvn clean install jacoco:prepare-agent package jacoco:report
 
     - name: Coverage Reports
+      if: github.ref == 'refs/heads/main' && github.actor != 'dependabot[bot]'
       run: mvn omni-coveragereporter:report
       env:
          COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLS_REPO_TOKEN }}
