@@ -25,7 +25,7 @@
         <kotlin.version>2.5.0</kotlin.version>
         <kotlin.code.style>official</kotlin.code.style>
         <r2dbc-postgresql.version>0.8.13.RELEASE</r2dbc-postgresql.version>
-        <resilience4j.version>2.3.0</resilience4j.version>
+        <resilience4j.version>2.4.0</resilience4j.version>
         <kotlin-logging-jvm.version>3.0.5</kotlin-logging-jvm.version>
         <kotlinx-coroutines-core.version>1.6.3-native-mt</kotlinx-coroutines-core.version>
         <kotlinx-coroutines-reactor.version>1.6.3-native-mt</kotlinx-coroutines-reactor.version>
@@ -35,7 +35,7 @@
         <springmockk.version>5.0.1</springmockk.version>
         <postgresql.version>42.7.8</postgresql.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-compiler-plugin.source>${java.version}</maven-compiler-plugin.source>
         <maven-compiler-plugin.target>${java.version}</maven-compiler-plugin.target>
         <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
